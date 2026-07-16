@@ -1,0 +1,167 @@
+body{
+    background-image: url("background.jpg");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow:hidden;
+}
+
+.header{
+    height:20%;
+    color:#ffd700;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 10px;
+}
+
+.score{
+    margin-top: -20px;
+    height:10%;
+    display:flex;
+    flex-wrap:wrap;
+    text-align: center;
+    gap:90px;
+    justify-content: center;
+}
+
+#highscore{
+    font-family: cursive;
+    color:#ffffff;
+    font-size: 30px;
+}
+
+.chance{
+    font-family: cursive;
+    color:#ffffff;
+    font-size: 30px;
+}
+
+.container{
+    align-items: center;
+    justify-content: center;
+    display:flex;
+}
+
+.lower{
+    width:25%;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    color:cyan;
+    margin-top:-30px;
+}
+
+.message{
+    margin-top: -20px;
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color:#fff8dc;
+}
+
+#box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#cloud{
+    margin-top: -90px;
+    height:500px;
+    width:600px;
+    background-image:url("cloud_without_outline.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:none;
+    outline:none;
+}
+
+#guess{
+    width:450px;
+    height: 100px;
+    font-size: 40px;
+    text-align: center;
+    caret-color: transparent;
+    background: transparent;
+    color:#ffffff;
+    outline:none;
+    border:none;
+    padding: 0;
+}
+
+#guess:focus{
+    margin-top: -10px;
+    height:500px;
+    width:600px;
+    background-image:url("cloud.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:none;
+    outline:none;
+}
+
+#guess::placeholder{
+    text-align: center;
+    font-size: 40px;
+    color:grey;
+}
+#check{
+    height:40px;
+    width:250px;
+    background-color:#ffd700;
+    color:#3f0071;
+    outline:none;
+    border: none;
+    border-radius: 30px;
+    margin-top:-102px;
+}
+
+.higher{
+    width:25%;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    color:cyan;
+    margin-top:-30px;
+}
+
+#winner{
+    text-align: center;
+    color:#39ff14;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top:5px;
+}
+
+.end{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.newgame{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #7b2cbf;
+    color:#ffffff;
+    border-radius: 30px;
+    outline: none;
+    border:none;
+    width:150px;
+    height:50px;
+    font-size:20px;
+    margin-top: -10px;
+}
+
+
+

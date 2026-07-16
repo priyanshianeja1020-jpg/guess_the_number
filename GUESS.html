@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS THE Number</title>
+    <link rel="stylesheet" href="GUESS.css">  
+</head>
+<body>
+    <!--heading-->
+    <div class="header">
+        <h1>GUESS THE NUMBER?</h1>
+    </div>
+    <!--scores-->
+    <div class="score">
+        <h2 id="highscore">High Score:</h2>
+        <h2 class="chance">Chances:<span style="color:#ffd700;">0</span></h2>
+    </div>
+    <!--left side-->
+    <div class="container">
+    <div class="lower"></div>
+    <!--main-->
+    <div class="message">
+        <h2>Enter The Number</h2>
+        <div id="box">
+            <div id="cloud"><input type="text" id="guess" placeholder="RANGE 1 TO 100 "></div>
+            <button id="check">CHECK</button>
+        </div>
+    </div>
+    <!--right side-->
+    <div class="higher"></div>
+    </div>
+    <div id="winner"></div>
+    <div class="end">
+        <button class="newgame">NEW GAME</button>
+    </div>
+    <script src="GUESS.js"></script>
+</body>
+</html>
